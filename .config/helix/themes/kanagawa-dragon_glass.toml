@@ -1,0 +1,9 @@
+inherits = "kanagawa-dragon"
+
+"ui.background" = {}
+"ui.gutter" = { fg = "dragonBlack6" }
+"ui.linenr" = { fg = "dragonBlack6" }
+"ui.linenr.selected" = { fg = "roninYellow", modifiers = ["normal"] }
+"ui.bufferline" = { fg = "fujiWhite", bg = "dragonBlack0" }
+"ui.bufferline.active" = { fg = "fujiWhite", bg = "dragonBlack0" }
+"ui.statusline" = { fg = "fujiWhite", bg = "dragonBlack0" }

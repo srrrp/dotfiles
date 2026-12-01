@@ -1,16 +1,16 @@
 command = /usr/local/bin/fish
-theme = Catppuccin Macchiato
-font-family = MonoLisa
+theme = Kanagawa Dragon
+font-family = Berkeley Mono
 font-size = 13
 font-variation-bold = wght=500
 font-variation-bold-italic = wght=500
-adjust-cell-width = -2%
+# adjust-cell-width = -2%
 adjust-cell-height = 1%
 
 
 cursor-style = block
 cursor-style-blink = false
-cursor-opacity = 0.4
+cursor-opacity = 0.8
 shell-integration-features = no-cursor
 
 macos-titlebar-style = hidden
