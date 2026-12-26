@@ -1,0 +1,4 @@
+inherits = "jetbrains_dark"
+
+"ui.background" = {}
+"comment" = { fg = "blue133", modifiers = ["italic"] }

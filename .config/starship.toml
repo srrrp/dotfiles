@@ -14,7 +14,7 @@ disabled = true
 
 [custom.dir_home]
 when = '[ "$PWD" = "$HOME" ]'
-command = "echo '[home]'"
+command = "echo '~'"
 format = '[$output]($style) '
 style = "bold blue"
 
