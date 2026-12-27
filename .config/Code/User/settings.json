@@ -5,10 +5,10 @@
   "editor.glyphMargin": false,
   "editor.codeLens": false,
   "editor.smoothScrolling": true,
-  "editor.fontFamily": "JetBrains Mono, Menlo, monospace",
+  "editor.fontFamily": "BerkeleyMono Nerd Font, Menlo, monospace",
   "editor.fontSize": 15,
   "terminal.integrated.fontSize": 14,
-  "terminal.integrated.fontWeightBold": "500",
+  //"terminal.integrated.fontWeightBold": "500",
   "terminal.integrated.profiles.osx": {
     "fish": {
       "path": "/usr/local/bin/fish",

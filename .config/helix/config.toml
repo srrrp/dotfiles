@@ -1,4 +1,4 @@
-theme = "jetbrains"
+theme = "catppuccin_macchiato_glass"
 
 [editor]
 bufferline = "always"
